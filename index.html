@@ -6,6 +6,7 @@
 .languages button{padding:10px}.languages [aria-pressed=true]{background:#583acb;color:white}
 table{width:100%;margin:15px auto;border-collapse:collapse;font-size:clamp(12px,3vw,16px)}td,th{padding:5px 2px;border-bottom:1px solid #cfc6ee;text-align:left}
 progress{width:100%;accent-color:#583acb}summary{cursor:pointer;margin:12px 0}
+strong.focus{font-weight:800;color:#462193}
 </style>
 <header>✦ Olimpiade Ayra <small>KMSI 2026 · LEVEL 1–4</small></header><main id="app"></main>
 <script>
@@ -132,10 +133,38 @@ function simulationLabel(i){
 function topicCard(t,i){
  return `<article class="topicCard"><small>#kmsi${subject===2?" · "+pct(t.items):""}</small><h3><span>${t.title.split(' ')[0]}</span>${t.title.slice(t.title.indexOf(' ')+1)}</h3><button class="short" onclick="topic(${i})">Latihan 7 soal · Paket A atau B →</button><div class="actions"><button onclick="learn(${i})">Pembahasan Materi</button><button class="primary" onclick="practice(${i},2)">${simulationLabel(i)}</button></div></article>`
 }
+function focusText(value,key=''){
+ if(!value)return ''
+ const literal=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')
+ const term=key.split('/')[0].trim()
+ const patterns=[
+ /【[^】]+】|“[^”]{1,36}”/gu,
+ /\d+(?:[.,]\d+)?(?:\s*[+×÷−:=\/\-]\s*\d+(?:[.,]\d+)?)+(?:\s*(?:cm|kg|km|menit|jam|%))?/gu,
+ /(?<= — )[^.,!?;]{2,55}(?=[.,!?;]|$)/gu,
+ /\b(?:menahan banyak panas|menahan panas|penuh kawah|air cair|satelit alami|lapisan gasnya tipis sekali|dorongan atau tarikan|dari makanan ke pemakannya|lebih hangat|lebih dingin|bergetar|merambat|memantul|mengelilingi Matahari|tertarik magnet|larut dalam air|perubahan energi|perubahan wujud|berubah wujud|alat dan satuan|titik awal|tempat hidup|heterogen|homogen|bagian tubuh|perubahan yang bisa diamati|setiap indra|magnet|ukuran|kelarutan|gaya gravitasi|sumber energi|rantai makanan|fotosintesis|menguap|mencair|membeku|mengembun|konduksi|konveksi|radiasi|gaya gesek|matahari|planet terdekat|penyebut|pembilang|bagian sama besar|kelipatan|faktor positif|selisih posisi|panjang dan lebar|sisi persegi|titik sudut|harga satuan|bangun datar|benda ruang|judul dan satuan|nilai angka|satuan|puluhan|ratusan|mengubah jumlah|suku berikutnya|jumlah awal|dikurangi sisa|luas|keliling|volume|rata-rata|sudut siku-siku|dibagi rata|sama banyak|subjek|kata kerja|kata bantu|kata tanya|kata sifat|kata benda|bunyi pertama|makna serupa|makna berlawanan|bentuk atau fungsi|kegiatan harian|pekerjaan utama|jam dan menit|tindakan yang diminta|tujuan percakapan|subject|action verbs?|past tense|simple present|present continuous|adjectives?|adverbs?|pronouns?|nouns?|plural|singular|opposite|same meaning|every day|yesterday|tomorrow|right now|vowel sound|main idea|clues?|key words?)\b/giu,
+ /(?<=\b(?:karena|sehingga|akibatnya|berarti|means|because|look for|use|choose|find|notice|perhatikan|cari|hitung|bagi|kalikan|tambahkan|kurangi) )[^.,;!?”?]{2,44}(?=[.,;!?]|$)/giu
+ ]
+ if(term&&term.length<=38&&!/^\d+$/.test(term))patterns.splice(2,0,new RegExp('(?<![\\p{L}\\d])'+literal(term)+'(?![\\p{L}\\d])','giu'))
+ const parts=[]
+ for(const pattern of patterns){
+  for(const m of value.matchAll(pattern)){
+   if(parts.length>= (value.length>110?3:2))break
+   const a=m.index,b=a+m[0].length
+   if(parts.some(p=>a<p.b&&b>p.a||p.text===m[0].toLowerCase()))continue
+   parts.push({a,b,text:m[0].toLowerCase()})
+  }
+ }
+ if(!parts.length){
+  const lead=value.match(/^[^.!?;]{3,66}(?=[.!?;]|$)/u)
+  if(lead&&lead[0].length<value.length*.78)parts.push({a:0,b:lead[0].length})
+ }
+ for(const {a,b} of parts.sort((x,y)=>y.a-x.a))value=value.slice(0,a)+'<strong class="focus">'+value.slice(a,b)+'</strong>'+value.slice(b)
+ return value
+}
 function renderLesson(i){
  const {head,cards}=lessons[i]
  app.innerHTML=`<div class=row><button onclick="home()">← Semua topik</button><small>PEMBAHASAN MATERI</small></div>${toggle()}
- <section><small>${bank[i].title}</small><h1>${head[0]}</h1><p>${bi(lessons[i].en?.[0],head[1])}</p>
+ <section><small>${bank[i].title}</small><h1>${head[0]}</h1><p>${bi(focusText(lessons[i].en?.[0]),focusText(head[1]))}</p>
  <div class="choices">${cards.map(([name],j)=>`<button onclick="explore(${i},${j})">${name}</button>`).join('')}</div>
  <aside id="detail" aria-live="polite"></aside>
  <div class=row><button id="previous">← Sebelumnya</button><button id="next">Berikutnya →</button></div></section>
@@ -148,7 +177,7 @@ function explore(i,j){
  const cards=lessons[i].cards,[name,heading,body]=cards[j]
  document.querySelectorAll('.choices:not(.guess) button').forEach((b,k)=>{b.classList.toggle('active',k===j);b.setAttribute('aria-pressed',k===j)})
  const paragraphs=lessons[i].reading[j]
- document.getElementById('detail').innerHTML=`<small>${name} · ${j+1} / ${cards.length}</small><h2>${bi(name,heading)}</h2>${body}<details class="reading"><summary><span>${bi("Read more","Baca lebih lengkap")}</span><span>${bi("Show less","Ringkas kembali")}</span></summary>${bi(`<p>${lessons[i].en?.[j+1]}</p><p>${paragraphs[0].replace("Perhatikan contoh lain. ","Another example. ")}</p>`,paragraphs.map(p=>`<p>${p}</p>`).join(""))}</details>`
+ document.getElementById('detail').innerHTML=`<small>${name} · ${j+1} / ${cards.length}</small><h2>${bi(name,heading)}</h2>${focusText(body,name.replace(/^\S+ /u,""))}<details class="reading"><summary><span>${bi("Read more","Baca lebih lengkap")}</span><span>${bi("Show less","Ringkas kembali")}</span></summary>${bi(`<p>${focusText(lessons[i].en?.[j+1],name)}</p><p>${focusText(paragraphs[0].replace("Perhatikan contoh lain. ","Another example. "))}</p>`,paragraphs.map(p=>`<p>${focusText(p)}</p>`).join(""))}</details>`
  const prev=document.getElementById('previous'),next=document.getElementById('next')
  prev.disabled=j===0;prev.onclick=()=>explore(i,j-1)
  next.textContent=j===cards.length-1?'Dari awal ↺':'Berikutnya →'
@@ -157,7 +186,7 @@ function explore(i,j){
 function guess(i,n,el){
  document.querySelectorAll('.guess button').forEach(b=>b.classList.toggle('active',b===el))
  const h=lessons[i].head
- document.getElementById('feedback').innerHTML=`<aside class="${n===3?'ok':'bad'}"><b>${n===3?bi("Right!","Tepat!"):bi("Try again.","Coba lagi, ya.")}</b> ${bi(lessons[i].en?.[4],h[5])}</aside>`
+ document.getElementById('feedback').innerHTML=`<aside class="${n===3?'ok':'bad'}"><b>${n===3?bi("Right!","Tepat!"):bi("Try again.","Coba lagi, ya.")}</b> ${bi(focusText(lessons[i].en?.[4],h[3]),focusText(h[5],h[3]))}</aside>`
 }
 function home(){silence()
 clearInterval(timer)
@@ -214,7 +243,7 @@ function finish(timeout=false){
 function renderReview(timeout){ const graded=list.filter(x=>!isOral(x)),oral=list.length-graded.length,empty=answers.filter((a,i)=>!isOral(list[i])&&!a.trim()).length;
  retry=graded.filter((x,i)=>!correct(x,answers[i]))
  let points=list.reduce((n,x,i)=>n+(correct(x,answers[i])?(x.options?3:5):(x.options?-1:-2)),0)
- app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${graded.length?(graded.length-retry.length)+" dari "+graded.length+" benar":"Review lisan"}</h1><p>${oral?oral+" lisan · cek sendiri. ":""}${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${toggle()}${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article>${badge(x)} <span class="tag ${isOral(x)||ok?'ok':'bad'}">${isOral(x)?'Cek sendiri':ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p class="prompt"><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>${isOral(x)?'Contoh':'Kunci'} — <b>${x.k.split('/')[0]}</b><aside><b>${bi("Explanation","Pembahasan")}</b><br>${bi(x.english,x.why)}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
+ app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${graded.length?(graded.length-retry.length)+" dari "+graded.length+" benar":"Review lisan"}</h1><p>${oral?oral+" lisan · cek sendiri. ":""}${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${toggle()}${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article>${badge(x)} <span class="tag ${isOral(x)||ok?'ok':'bad'}">${isOral(x)?'Cek sendiri':ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p class="prompt"><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>${isOral(x)?'Contoh':'Kunci'} — <b>${x.k.split('/')[0]}</b><aside><b>${bi("Explanation","Pembahasan")}</b><br>${bi(focusText(x.english,x.k),focusText(x.why,x.k))}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
  document.querySelectorAll('.answer').forEach((el,i)=>el.textContent=answers[i].trim()||'—');scrollTo(0,0)
 }
 function renderOsn(i){
@@ -251,9 +280,9 @@ function mission(){
  const rank=x=>progress.scores[x.id]===false?0:progress.scores[x.id]?2:1
  start(shuffle(grammarItems()).sort((a,b)=>rank(a)-rank(b)).slice(0,7),'Grammar Adventure')
 }
-function verbs(){return `<aside>${bi('Look at who does the action every day. With he, she or it, add -s or -es to most action verbs. Have changes to has.','Lihat siapa yang melakukan kegiatan setiap hari. Untuk he, she atau it, kebanyakan kata kerja mendapat tambahan -s atau -es. Have berubah menjadi has.')}
+function verbs(){return `<aside>${bi('Look at who does the action every day. With he, she or it, add <strong class="focus">-s or -es</strong> to most action verbs. <strong class="focus">Have changes to has</strong>.','Lihat siapa yang melakukan kegiatan setiap hari. Untuk he, she atau it, kebanyakan kata kerja mendapat tambahan <strong class="focus">-s atau -es</strong>. <strong class="focus">Have berubah menjadi has</strong>.')}
 <table><tr><th>I</th><td>am</td><td>go</td><td>play</td><td>have</td></tr><tr><th>You / We / They</th><td>are</td><td>go</td><td>play</td><td>have</td></tr><tr><th>He / She / It</th><td>is</td><td>goes</td><td>plays</td><td>has</td></tr></table>
-<details><summary>Ayra ___ to school every day. Go or goes?</summary><p>${bi('Ayra is one girl. Replace Ayra with she. She goes to school every day. Now add a friend. They go to school every day.','Ayra satu anak perempuan. Ganti Ayra dengan she. She goes to school every day. Kalau Ayra bersama teman, gunakan they. They go to school every day.')}</p></details></aside>`}
+<details><summary>Ayra ___ to school every day. Go or goes?</summary><p>${bi('Ayra is one girl. Replace Ayra with she. <strong class="focus">She goes</strong> to school every day. Now add a friend. <strong class="focus">They go</strong> to school every day.','Ayra satu anak perempuan. Ganti Ayra dengan she. <strong class="focus">She goes</strong> to school every day. Kalau Ayra bersama teman, gunakan they. <strong class="focus">They go</strong> to school every day.')}</p></details></aside>`}
 function backStudy(){return '<button onclick="home()">← Semua topik</button>'+toggle()}
 function grammar(){
  app.innerHTML=backStudy()+`<section><small>LEVEL ${level} · ${pct(grammarItems())}</small><h1>Grammar Adventure</h1>${verbs()}<p>${bi('Missed questions come first in your next mission.','Soal yang keliru muncul lebih dulu di misi berikutnya.')}</p><button class="primary" onclick="mission()">Mulai misi · 7 soal →</button></section><div class="grid topics">${grammarTopics().map(i=>topicCard(bank[i],i)).join('')}</div>`;scrollTo(0,0)
@@ -284,12 +313,12 @@ function speakWord(example){
  voice=new SpeechSynthesisUtterance(deck[step].w[example?'example':'word']);voice.lang='en-US';voice.rate=.8;window.speechSynthesis.speak(voice)
 }
 function definition(w){
- return `<aside><b>${w.word} · ${w.meaning}</b><p>${bi(w.example,w.example+'<br>'+w.translation)}</p>${w.synonym?bi('Similar','Sinonim')+' · '+w.synonym+'<br>':''}${w.antonym?bi('Opposite','Antonim')+' · '+w.antonym:''}</aside>`
+ return `<aside><b>${w.word} · ${w.meaning}</b><p>${bi(focusText(w.example,w.word),focusText(w.example,w.word)+'<br>'+focusText(w.translation,w.meaning))}</p>${w.synonym?bi('Similar','Sinonim')+' · '+w.synonym+'<br>':''}${w.antonym?bi('Opposite','Antonim')+' · '+w.antonym:''}</aside>`
 }
 function flash(){
  silence()
  let {w,choices}=deck[step]
- app.innerHTML=`<button onclick="vocabulary()">← Vocabulary</button>${toggle()}<section><small>${themeName(w.theme)} · ${step+1} / ${deck.length}</small><h1>${w.word}</h1><p>${w.example}</p>${window.speechSynthesis?'<button onclick="speakWord(false)">🔊 Kata</button> <button onclick="speakWord(true)">🔊 Kalimat</button>':''}<details><summary>${bi('Flip card','Balik kartu')}</summary>${definition(w)}</details><h3>${bi('Which meaning fits?','Apa arti kata ini?')}</h3>${choices.map((c,k)=>`<button class="choice ${picks[step]===c?'active':''}" onclick="picks[step]=deck[step].choices[${k}];flash()">${c}</button>`).join('')}<div class="row"><button ${step?'':'disabled'} onclick="step--;flash()">← Kembali</button><button class="primary" ${picks[step]?'':'disabled'} onclick="${step===deck.length-1?'wordResult()':'step++;flash()'}">${step===deck.length-1?'Hasil':'Lanjut →'}</button></div></section>`;scrollTo(0,0)
+ app.innerHTML=`<button onclick="vocabulary()">← Vocabulary</button>${toggle()}<section><small>${themeName(w.theme)} · ${step+1} / ${deck.length}</small><h1>${w.word}</h1><p>${focusText(w.example,w.word)}</p>${window.speechSynthesis?'<button onclick="speakWord(false)">🔊 Kata</button> <button onclick="speakWord(true)">🔊 Kalimat</button>':''}<details><summary>${bi('Flip card','Balik kartu')}</summary>${definition(w)}</details><h3>${bi('Which meaning fits?','Apa arti kata ini?')}</h3>${choices.map((c,k)=>`<button class="choice ${picks[step]===c?'active':''}" onclick="picks[step]=deck[step].choices[${k}];flash()">${c}</button>`).join('')}<div class="row"><button ${step?'':'disabled'} onclick="step--;flash()">← Kembali</button><button class="primary" ${picks[step]?'':'disabled'} onclick="${step===deck.length-1?'wordResult()':'step++;flash()'}">${step===deck.length-1?'Hasil':'Lanjut →'}</button></div></section>`;scrollTo(0,0)
 }
 function wordResult(){
  silence();let score=0
@@ -304,7 +333,3 @@ function wordResult(){
 
 choose(2,0)
 </script></html>
-
-
-
-
