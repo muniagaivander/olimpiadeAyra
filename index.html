@@ -1,7 +1,12 @@
 <!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Olimpiade Ayra · KMSI & OSN</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:930px;padding:20px;color:#242248;background:#f6f5ff;font:17px/1.55 system-ui}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:4px 0 24px;font-weight:850;font-size:21px}small,label{font-weight:650;font-size:14px;color:#615d81}section,article,button,input{border:1px solid #dedbf1;background:white;border-radius:18px;padding:18px;color:inherit;font:inherit}section,article{margin-bottom:16px;padding:clamp(17px,4vw,36px)}button{cursor:pointer;font-weight:650;padding:13px 18px;border-radius:14px}button:hover,button.active{background:#eeeaff;border-color:#6345dc}button.primary{background:#583acb;color:white;border-color:transparent}button.primary:hover{background:#4227af}button:disabled{opacity:.4;cursor:default}.hero{background:linear-gradient(120deg,#2a2063,#5935b2);color:white;position:relative;overflow:hidden}.hero button{color:#34217c}.hero p{max-width:72%}.hero svg{position:absolute;right:1%;width:26%;top:12%;pointer-events:none}h1,h2,h3{line-height:1.3;margin:0 0 14px}h1{font-size:clamp(25px,4vw,38px)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}.grid button{text-align:left;display:grid;gap:5px;padding:18px}.grid b{font-size:30px}.choice,input{width:100%;text-align:left;margin:6px 0}.choice strong{display:inline-block;width:32px;color:#684ac7}progress{width:100%;accent-color:#6440da;margin:18px 0 26px}.nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.nav button{padding:6px;min-width:38px;border-radius:10px;font-size:14px}.done,.ok{color:#08694e;background:#dcf8ef}.bad{color:#943916;background:#fff0df}.nav .active{outline:2px solid #684ac7}.tag{padding:5px 10px;border-radius:9px;font-size:14px;font-weight:bold}aside{background:#f4f1ff;padding:15px;border-radius:12px;margin-top:16px}p{overflow-wrap:anywhere}footer{text-align:center;margin:30px 0;font-size:14px}a{color:#55409c}
-.topics{grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:18px}.topicCard{display:flex;flex-direction:column;margin:0;padding:18px}.topicCard h3{display:flex;align-items:center;gap:12px;font-size:19px}.topicCard span{font-size:32px}.actions{display:grid;grid-template-columns:1fr 1.28fr;gap:8px}.actions button,.choices button,.topicCard .short,#previous,#next{font-size:15px;padding:12px 9px;text-align:center;align-items:center;line-height:1.35}.topicCard .short{margin:auto 0 14px;color:#5943ac;background:none;border:0;text-align:left;padding:8px 0}.short:hover{text-decoration:underline}.actions button:first-child{background:#f0edff;color:#462aab}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices .active{background:#5636bc;color:white}#detail{margin:20px 0;padding:22px;border-left:5px solid #8561df}#detail h2,section h1,section h3{margin-top:10px}@media(max-width:420px){body{padding:12px}.topicCard{padding:13px}.actions button{font-size:14px;padding:12px 5px}#detail{padding:15px}}.reading{margin-top:16px;border-top:1px solid #d8cff9}.reading summary{cursor:pointer;color:#4926a6;font-weight:700;padding:14px 0 4px}.reading:not([open]) span+span,.reading[open] span:first-child{display:none}.reading p{max-width:62ch;line-height:1.72;margin:14px 0 0}nav{display:flex;gap:6px;margin:0 0 12px}nav button{flex:1;padding:12px 2px;font-size:clamp(13px,3vw,16px)}nav button[aria-pressed=true]{background:#392282;color:white}.osn{display:flex;align-items:center;justify-content:space-between;background:#fff4d6;border-color:#efdb9e;gap:10px;flex-wrap:wrap;padding:16px 22px}.osn button{font-size:15px;padding:10px 16px}.hero h1{max-width:75%}.choices button,.choice,h2{overflow-wrap:anywhere}.choices button{text-align:left}.choice{line-height:1.45}#detail{overflow-wrap:anywhere}h2{font-size:clamp(19px,4vw,25px)}@media(max-width:500px){.hero svg{top:25%}.hero p{font-size:15px}.hero small{font-size:12px}.hero h1{font-size:24px}.osn{justify-content:center}}.sources{padding:22px;background:#fffae9;border-color:#efdaa0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filters button{font-size:15px;overflow-wrap:anywhere;padding:12px}.source{display:inline-block;font-weight:750;font-size:14px;color:#5137a0;background:#efeaff;padding:4px 9px;border-radius:8px;overflow-wrap:anywhere}.s1{color:#834600;background:#ffedc9}.s2{color:#006054;background:#d7f8f1}.prompt{white-space:pre-line}summary{cursor:pointer}details{margin-top:10px}.sources p{margin:6px 0 14px}</style>
+.topics{grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:18px}.topicCard{display:flex;flex-direction:column;margin:0;padding:18px}.topicCard h3{display:flex;align-items:center;gap:12px;font-size:19px}.topicCard span{font-size:32px}.actions{display:grid;grid-template-columns:1fr 1.28fr;gap:8px}.actions button,.choices button,.topicCard .short,#previous,#next{font-size:15px;padding:12px 9px;text-align:center;align-items:center;line-height:1.35}.topicCard .short{margin:auto 0 14px;color:#5943ac;background:none;border:0;text-align:left;padding:8px 0}.short:hover{text-decoration:underline}.actions button:first-child{background:#f0edff;color:#462aab}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices .active{background:#5636bc;color:white}#detail{margin:20px 0;padding:22px;border-left:5px solid #8561df}#detail h2,section h1,section h3{margin-top:10px}@media(max-width:420px){body{padding:12px}.topicCard{padding:13px}.actions button{font-size:14px;padding:12px 5px}#detail{padding:15px}}.reading{margin-top:16px;border-top:1px solid #d8cff9}.reading summary{cursor:pointer;color:#4926a6;font-weight:700;padding:14px 0 4px}.reading:not([open]) span+span,.reading[open] span:first-child{display:none}.reading p{max-width:62ch;line-height:1.72;margin:14px 0 0}nav{display:flex;gap:6px;margin:0 0 12px}nav button{flex:1;padding:12px 2px;font-size:clamp(13px,3vw,16px)}nav button[aria-pressed=true]{background:#392282;color:white}.osn{display:flex;align-items:center;justify-content:space-between;background:#fff4d6;border-color:#efdb9e;gap:10px;flex-wrap:wrap;padding:16px 22px}.osn button{font-size:15px;padding:10px 16px}.hero h1{max-width:75%}.choices button,.choice,h2{overflow-wrap:anywhere}.choices button{text-align:left}.choice{line-height:1.45}#detail{overflow-wrap:anywhere}h2{font-size:clamp(19px,4vw,25px)}@media(max-width:500px){.hero svg{top:25%}.hero p{font-size:15px}.hero small{font-size:12px}.hero h1{font-size:24px}.osn{justify-content:center}}.sources{padding:22px;background:#fffae9;border-color:#efdaa0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filters button{font-size:15px;overflow-wrap:anywhere;padding:12px}.source{display:inline-block;font-weight:750;font-size:14px;color:#5137a0;background:#efeaff;padding:4px 9px;border-radius:8px;overflow-wrap:anywhere}.s1{color:#834600;background:#ffedc9}.s2{color:#006054;background:#d7f8f1}.prompt{white-space:pre-line}summary{cursor:pointer}details{margin-top:10px}.sources p{margin:6px 0 14px}[data-lang=en] .indo,[data-lang=id] .english{display:none!important}
+.languages{position:sticky;top:0;z-index:4;display:flex;align-items:center;justify-content:center;gap:6px;background:#f4f1ff;padding:9px 0;margin:12px 0;font-size:14px;border-radius:14px}
+.languages button{padding:10px}.languages [aria-pressed=true]{background:#583acb;color:white}
+table{width:100%;margin:15px auto;border-collapse:collapse;font-size:clamp(12px,3vw,16px)}td,th{padding:5px 2px;border-bottom:1px solid #cfc6ee;text-align:left}
+progress{width:100%;accent-color:#583acb}summary{cursor:pointer;margin:12px 0}
+</style>
 <header>✦ Olimpiade Ayra <small>KMSI 2026 · LEVEL 1–4</small></header><main id="app"></main>
 <script>
 const app=document.querySelector('main')
@@ -34,7 +39,7 @@ async function choose(l,s){
 async function learn(i){
  if(!lessons[i]){
   loading('Memuat materi')
-  try{lessons[i]=await rpc('ayra_lesson',{topic:bank[i].id})}
+  try{lessons[i]=await rpc(subject===2?'ayra_english_lesson':'ayra_lesson',{topic:bank[i].id})}
   catch(e){networkFailure(()=>learn(i),true);return}
  }
  renderLesson(i)
@@ -101,7 +106,7 @@ async function reviewBatches(){
  let rows=[]
  for(let i=0;i<list.length;i+=35){
   const entries=list.slice(i,i+35).map(({id},j)=>({id,value:answers[i+j]}))
-  rows=rows.concat(await rpc('ayra_review',{entries}))
+  rows=rows.concat(await rpc(subject===2?'ayra_english_review':'ayra_review',{entries}))
  }
  return rows
 }
@@ -117,6 +122,7 @@ async function grade(timeout){
   app.insertAdjacentHTML('beforeend','<p>Jawabanmu masih di halaman ini. Jangan tutup atau muat ulang halaman.</p>')
   return
  }
+ if(subject===2){list.filter(x=>!isOral(x)).forEach(x=>progress.scores[x.id]=!!x.ok);save()}
  renderReview(timeout)
 }
 
@@ -124,25 +130,25 @@ function simulationLabel(i){
  return 'Simulasi Khusus Topik ini ('+bank[i].items.length+' soal)'
 }
 function topicCard(t,i){
- return `<article class="topicCard"><small>#kmsi</small><h3><span>${t.title.split(' ')[0]}</span>${t.title.slice(t.title.indexOf(' ')+1)}</h3><button class="short" onclick="topic(${i})">Latihan 7 soal · Paket A atau B →</button><div class="actions"><button onclick="learn(${i})">Pembahasan Materi</button><button class="primary" onclick="practice(${i},2)">${simulationLabel(i)}</button></div></article>`
+ return `<article class="topicCard"><small>#kmsi${subject===2?" · "+pct(t.items):""}</small><h3><span>${t.title.split(' ')[0]}</span>${t.title.slice(t.title.indexOf(' ')+1)}</h3><button class="short" onclick="topic(${i})">Latihan 7 soal · Paket A atau B →</button><div class="actions"><button onclick="learn(${i})">Pembahasan Materi</button><button class="primary" onclick="practice(${i},2)">${simulationLabel(i)}</button></div></article>`
 }
 function renderLesson(i){
  const {head,cards}=lessons[i]
- app.innerHTML=`<div class=row><button onclick="home()">← Semua topik</button><small>PEMBAHASAN MATERI</small></div><br>
- <section><small>${bank[i].title}</small><h1>${head[0]}</h1><p>${head[1]}</p>
+ app.innerHTML=`<div class=row><button onclick="home()">← Semua topik</button><small>PEMBAHASAN MATERI</small></div>${toggle()}
+ <section><small>${bank[i].title}</small><h1>${head[0]}</h1><p>${bi(lessons[i].en?.[0],head[1])}</p>
  <div class="choices">${cards.map(([name],j)=>`<button onclick="explore(${i},${j})">${name}</button>`).join('')}</div>
  <aside id="detail" aria-live="polite"></aside>
  <div class=row><button id="previous">← Sebelumnya</button><button id="next">Berikutnya →</button></div></section>
- <section><small>COBA TEBAK · TANPA NILAI</small><h3>${head[2]}</h3>
+ <section><small>${bi("TRY IT · NO SCORE","COBA TEBAK · TANPA NILAI")}</small><h3>${bi(head[2].replace("Lengkapi kalimat berikut. ",""),head[2])}</h3>
  <div class="choices guess">${shuffle([3,4]).map(n=>`<button onclick="guess(${i},${n},this)">${head[n]}</button>`).join('')}</div><div id="feedback" aria-live="polite"></div></section>
  <div class=row><button onclick="home()">← Semua topik</button><button class=primary onclick="practice(${i},2)">${simulationLabel(i)}</button></div><br>`
- explore(i,0);scrollTo(0,0)
+ if(subject===2&&level===1&&i===5)document.getElementById("detail").insertAdjacentHTML("afterend",verbs());explore(i,0);scrollTo(0,0)
 }
 function explore(i,j){
  const cards=lessons[i].cards,[name,heading,body]=cards[j]
  document.querySelectorAll('.choices:not(.guess) button').forEach((b,k)=>{b.classList.toggle('active',k===j);b.setAttribute('aria-pressed',k===j)})
  const paragraphs=lessons[i].reading[j]
- document.getElementById('detail').innerHTML=`<small>${name} · ${j+1} / ${cards.length}</small><h2>${heading}</h2>${body}<details class="reading"><summary><span>Baca lebih lengkap</span><span>Ringkas kembali</span></summary>${paragraphs.map(p=>`<p>${p}</p>`).join('')}</details>`
+ document.getElementById('detail').innerHTML=`<small>${name} · ${j+1} / ${cards.length}</small><h2>${bi(name,heading)}</h2>${body}<details class="reading"><summary><span>${bi("Read more","Baca lebih lengkap")}</span><span>${bi("Show less","Ringkas kembali")}</span></summary>${bi(`<p>${lessons[i].en?.[j+1]}</p><p>${paragraphs[0].replace("Perhatikan contoh lain. ","Another example. ")}</p>`,paragraphs.map(p=>`<p>${p}</p>`).join(""))}</details>`
  const prev=document.getElementById('previous'),next=document.getElementById('next')
  prev.disabled=j===0;prev.onclick=()=>explore(i,j-1)
  next.textContent=j===cards.length-1?'Dari awal ↺':'Berikutnya →'
@@ -151,12 +157,12 @@ function explore(i,j){
 function guess(i,n,el){
  document.querySelectorAll('.guess button').forEach(b=>b.classList.toggle('active',b===el))
  const h=lessons[i].head
- document.getElementById('feedback').innerHTML=`<aside class="${n===3?'ok':'bad'}"><b>${n===3?'Tepat!':'Coba lagi, ya.'}</b> ${h[5]}</aside>`
+ document.getElementById('feedback').innerHTML=`<aside class="${n===3?'ok':'bad'}"><b>${n===3?bi("Right!","Tepat!"):bi("Try again.","Coba lagi, ya.")}</b> ${bi(lessons[i].en?.[4],h[5])}</aside>`
 }
 function home(){silence()
 clearInterval(timer)
 app.innerHTML=`<nav aria-label="Pilih level">${[1,2,3,4].map(n=>`<button aria-pressed="${level===n}" onclick="choose(${n},subject)">Level ${n}</button>`).join("")}</nav><nav aria-label="Pilih pelajaran">${subjects.map((name,i)=>`<button aria-pressed="${subject===i}" onclick="choose(level,${i})">${name}</button>`).join("")}</nav><section class=hero><svg viewBox="0 0 200 190" aria-hidden=true><g transform="rotate(-25 100 95)"><circle cx="100" cy="95" r="62" fill="#ffbc80"/><path d="M43 71Q110 98 160 78M49 128Q100 144 151 128" stroke="#f99574" stroke-width="12" fill="none"/><path d="M40 78C-70 130 270 130 160 78" fill="none" stroke="#f9e899" stroke-width="11"/></g><path fill="white" d="M36 13l4 13 13 4-13 4-4 13-4-13-13-4 13-4zM162 132l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/></svg><small style="color:#f7daba">SIMULASI KMSI · LEVEL ${level}</small><h1>${subjects[subject]}</h1><p>${bank.length} topik · ${all.length} soal<br>30 pilihan ganda · 5 isian · 60 menit</p><button onclick="simulate()">Mulai simulasi →</button></section>
-${sourceMenu()}<h2>Belajar per topik</h2><p>${all.length} soal · Latihan topik tanpa batas waktu. Untuk isian angka, cukup ketik angkanya. Tekan <b>Hasil</b> di soal terakhir untuk melihat pembahasan jawaban.</p><div class="grid topics">${bank.map(topicCard).join("")}</div><footer>Simulasi KMSI mengikuti format contoh 2025. Tag menunjukkan acuan latihan, bukan penerbit soal. Soal latihan disusun sendiri.<br><a href="https://science.nasa.gov/solar-system/planets/">Tata surya · NASA</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/SILABUS%20OSN%20SD.pdf">Silabus OSN SD 2022</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/2023.08.20%20Lembar%20Kerja%20Eksplorasi.pdf">Eksplorasi OSN 2023</a><br>Soal dan penilaian online melalui Supabase. Jawaban tidak disimpan sebagai riwayat.<br>Latihan mandiri. Bukan soal resmi.</footer>`
+${portal()}${sourceMenu()}<h2>Belajar per topik</h2><p>${all.length} soal · Latihan topik tanpa batas waktu. Untuk isian angka, cukup ketik angkanya. Tekan <b>Hasil</b> di soal terakhir untuk melihat pembahasan jawaban.</p><div class="grid topics">${bank.map(topicCard).join("")}</div><footer>Simulasi KMSI mengikuti format contoh 2025. Tag menunjukkan acuan latihan, bukan penerbit soal. Soal latihan disusun sendiri.<br><a href="https://science.nasa.gov/solar-system/planets/">Tata surya · NASA</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/SILABUS%20OSN%20SD.pdf">Silabus OSN SD 2022</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/2023.08.20%20Lembar%20Kerja%20Eksplorasi.pdf">Eksplorasi OSN 2023</a><br>Soal dan penilaian online melalui Supabase. Progres Bahasa Inggris disimpan di browser ini.<br>Latihan mandiri. Bukan soal resmi.</footer>`
 scrollTo(0,0)}
 function pack(items){
  if(level!==2||subject!==1)return [[0,2,4,6,8,10,12],[1,3,5,7,9,11,13]].map(ids=>ids.map(i=>items[i]))
@@ -208,7 +214,7 @@ function finish(timeout=false){
 function renderReview(timeout){ const graded=list.filter(x=>!isOral(x)),oral=list.length-graded.length,empty=answers.filter((a,i)=>!isOral(list[i])&&!a.trim()).length;
  retry=graded.filter((x,i)=>!correct(x,answers[i]))
  let points=list.reduce((n,x,i)=>n+(correct(x,answers[i])?(x.options?3:5):(x.options?-1:-2)),0)
- app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${graded.length?(graded.length-retry.length)+" dari "+graded.length+" benar":"Review lisan"}</h1><p>${oral?oral+" lisan · cek sendiri. ":""}${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article>${badge(x)} <span class="tag ${isOral(x)||ok?'ok':'bad'}">${isOral(x)?'Cek sendiri':ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p class="prompt"><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>${isOral(x)?'Contoh':'Kunci'} — <b>${x.k.split('/')[0]}</b><aside><b>Pembahasan</b><br>${x.why}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
+ app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${graded.length?(graded.length-retry.length)+" dari "+graded.length+" benar":"Review lisan"}</h1><p>${oral?oral+" lisan · cek sendiri. ":""}${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${toggle()}${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article>${badge(x)} <span class="tag ${isOral(x)||ok?'ok':'bad'}">${isOral(x)?'Cek sendiri':ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p class="prompt"><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>${isOral(x)?'Contoh':'Kunci'} — <b>${x.k.split('/')[0]}</b><aside><b>${bi("Explanation","Pembahasan")}</b><br>${bi(x.english,x.why)}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
  document.querySelectorAll('.answer').forEach((el,i)=>el.textContent=answers[i].trim()||'—');scrollTo(0,0)
 }
 function renderOsn(i){
@@ -225,7 +231,80 @@ function simulate(){
 }
 
 
+
+const themes=["Animals / Hewan","Food and drinks / Makanan dan minuman","School / Sekolah","Family and home / Keluarga dan rumah","Feelings and character / Perasaan dan sifat","Jobs and places / Profesi dan tempat","Nature / Alam","Daily activities / Kegiatan sehari-hari","Adjectives / Kata sifat","Verbs / Kata kerja"]
+let progress={words:{},scores:{},lang:'en'},words,deck,picks,step,mode
+try{Object.assign(progress,JSON.parse(localStorage.getItem('ayra.study.v1')))}catch{}
+function save(){try{localStorage.setItem('ayra.study.v1',JSON.stringify(progress))}catch{}}
+function language(l){
+ progress.lang=l;document.documentElement.dataset.lang=l
+ document.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.choice===l))
+}
+language(progress.lang)
+function bi(en,id){return subject!==2?id:`<span lang="en" class="english">${en}</span><span lang="id" class="indo">${id}</span>`}
+function toggle(){return subject!==2?'':`<div class="languages">Pembahasan ${['en','id'].map(l=>`<button data-choice="${l}" aria-pressed="${progress.lang===l}" onclick="language('${l}');save()">${l==='en'?'English':'Indonesia'}</button>`).join('')}</div>`}
+function pct(items){return Math.round(100*items.filter(x=>progress.scores[x.id]).length/items.length)+'%'}
+function portal(){return subject!==2?'':toggle()+`<section><div class="grid"><button onclick="vocabulary()">📖 Vocabulary Builder<small>1.000 kata & frasa · 10 tema →</small></button><button onclick="grammar()">🌱 Grammar Adventure<small>Level ${level} · ${pct(grammarItems())} dikuasai →</small></button></div><small>Progres tersimpan di browser ini. Persentase topik menghitung soal yang benar pada percobaan terakhir dari seluruh soal topik.</small></section>`}
+function grammarTopics(){return [[5],[2,4,5,6,9],[2,5,6,9],[2,3,4,6,9]][level-1]}
+function grammarItems(){return grammarTopics().flatMap(i=>bank[i].items)}
+function mission(){
+ const rank=x=>progress.scores[x.id]===false?0:progress.scores[x.id]?2:1
+ start(shuffle(grammarItems()).sort((a,b)=>rank(a)-rank(b)).slice(0,7),'Grammar Adventure')
+}
+function verbs(){return `<aside>${bi('Look at who does the action every day. With he, she or it, add -s or -es to most action verbs. Have changes to has.','Lihat siapa yang melakukan kegiatan setiap hari. Untuk he, she atau it, kebanyakan kata kerja mendapat tambahan -s atau -es. Have berubah menjadi has.')}
+<table><tr><th>I</th><td>am</td><td>go</td><td>play</td><td>have</td></tr><tr><th>You / We / They</th><td>are</td><td>go</td><td>play</td><td>have</td></tr><tr><th>He / She / It</th><td>is</td><td>goes</td><td>plays</td><td>has</td></tr></table>
+<details><summary>Ayra ___ to school every day. Go or goes?</summary><p>${bi('Ayra is one girl. Replace Ayra with she. She goes to school every day. Now add a friend. They go to school every day.','Ayra satu anak perempuan. Ganti Ayra dengan she. She goes to school every day. Kalau Ayra bersama teman, gunakan they. They go to school every day.')}</p></details></aside>`}
+function backStudy(){return '<button onclick="home()">← Semua topik</button>'+toggle()}
+function grammar(){
+ app.innerHTML=backStudy()+`<section><small>LEVEL ${level} · ${pct(grammarItems())}</small><h1>Grammar Adventure</h1>${verbs()}<p>${bi('Missed questions come first in your next mission.','Soal yang keliru muncul lebih dulu di misi berikutnya.')}</p><button class="primary" onclick="mission()">Mulai misi · 7 soal →</button></section><div class="grid topics">${grammarTopics().map(i=>topicCard(bank[i],i)).join('')}</div>`;scrollTo(0,0)
+}
+function today(){return new Date().toDateString()}
+function daily(){return Object.values(progress.words).filter(w=>w.day===today()).length}
+function streak(w){return progress.words[w.id]?.n??-1}
+function themeName(i){return bi(...themes[i].split(' / '))}
+async function vocabulary(){
+ silence()
+ if(!words){loading('Memuat kosakata');try{words=await rpc('ayra_words',{})}catch{networkFailure(vocabulary,true);return}}
+ app.innerHTML=backStudy()+`<section><small>${daily()} / 10 · Kata baru hari ini</small><h1>Vocabulary Builder</h1><p>${bi('Try ten new words a day. Get a word right twice in a row to master it. Missed words return in the next round.','Coba sepuluh kata baru setiap hari. Jawab benar dua kali berturut-turut untuk menguasai satu kata. Kata yang salah akan muncul lagi di putaran berikutnya.')}</p><button class="primary" onclick="roundWords(-1)">${daily()>=10?'Target tercapai! Latihan ekstra':'Latihan hari ini'} →</button></section><div class="grid">${themes.map((_,i)=>{
+ let pool=words.filter(w=>w.theme===i),n=pool.filter(w=>streak(w)>=2).length
+ return `<button onclick="roundWords(${i})">${themeName(i)}<small>${n} / ${pool.length} · ${Math.round(n*100/pool.length)}%</small><progress max="${pool.length}" value="${n}"></progress></button>`
+ }).join('')}</div>`;scrollTo(0,0)
+}
+function roundWords(i){
+ mode=i;step=0;picks=[]
+ let pool=shuffle(words.filter(w=>i<0||w.theme===i)),take=n=>pool.filter(w=>streak(w)===n)
+ let fresh=take(-1).slice(0,i<0&&daily()<10?10-daily():10)
+ let repeats=take(0).slice(0,3)
+ deck=fresh.length?[...repeats,...fresh,...take(1).slice(0,2)]:[...take(0),...take(1),...take(2)].slice(0,10)
+ deck=deck.map(w=>({w,choices:shuffle([w.meaning,...shuffle([...new Set(words.filter(v=>v.theme===w.theme&&v.meaning!==w.meaning).map(v=>v.meaning))]).slice(0,3)])}))
+ flash()
+}
+function speakWord(example){
+ silence();if(!window.speechSynthesis)return
+ voice=new SpeechSynthesisUtterance(deck[step].w[example?'example':'word']);voice.lang='en-US';voice.rate=.8;window.speechSynthesis.speak(voice)
+}
+function definition(w){
+ return `<aside><b>${w.word} · ${w.meaning}</b><p>${bi(w.example,w.example+'<br>'+w.translation)}</p>${w.synonym?bi('Similar','Sinonim')+' · '+w.synonym+'<br>':''}${w.antonym?bi('Opposite','Antonim')+' · '+w.antonym:''}</aside>`
+}
+function flash(){
+ silence()
+ let {w,choices}=deck[step]
+ app.innerHTML=`<button onclick="vocabulary()">← Vocabulary</button>${toggle()}<section><small>${themeName(w.theme)} · ${step+1} / ${deck.length}</small><h1>${w.word}</h1><p>${w.example}</p>${window.speechSynthesis?'<button onclick="speakWord(false)">🔊 Kata</button> <button onclick="speakWord(true)">🔊 Kalimat</button>':''}<details><summary>${bi('Flip card','Balik kartu')}</summary>${definition(w)}</details><h3>${bi('Which meaning fits?','Apa arti kata ini?')}</h3>${choices.map((c,k)=>`<button class="choice ${picks[step]===c?'active':''}" onclick="picks[step]=deck[step].choices[${k}];flash()">${c}</button>`).join('')}<div class="row"><button ${step?'':'disabled'} onclick="step--;flash()">← Kembali</button><button class="primary" ${picks[step]?'':'disabled'} onclick="${step===deck.length-1?'wordResult()':'step++;flash()'}">${step===deck.length-1?'Hasil':'Lanjut →'}</button></div></section>`;scrollTo(0,0)
+}
+function wordResult(){
+ silence();let score=0
+ const html=deck.map(({w},i)=>{
+ let ok=picks[i]===w.meaning
+ if(ok)score++
+ progress.words[w.id]={day:progress.words[w.id]?.day||today(),n:ok?Math.min(2,Math.max(0,streak(w))+1):0}
+ return `<article><b>${ok?'✓':'✗'} ${w.word}</b> · ${picks[i]}${definition(w)}</article>`
+ }).join('')
+ save();app.innerHTML=`<section><h1>${score} / ${deck.length} benar</h1><button onclick="vocabulary()">Pilih tema</button> <button class="primary" onclick="roundWords(${mode})">Putaran berikutnya →</button></section>${toggle()}${html}`;scrollTo(0,0)
+}
+
 choose(2,0)
 </script></html>
+
+
 
 
