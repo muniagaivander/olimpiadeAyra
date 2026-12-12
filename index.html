@@ -1,7 +1,7 @@
 <!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Olimpiade Ayra · KMSI & OSN</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:930px;padding:20px;color:#242248;background:#f6f5ff;font:17px/1.55 system-ui}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin:4px 0 24px;font-weight:850;font-size:21px}small,label{font-weight:650;font-size:14px;color:#615d81}section,article,button,input{border:1px solid #dedbf1;background:white;border-radius:18px;padding:18px;color:inherit;font:inherit}section,article{margin-bottom:16px;padding:clamp(17px,4vw,36px)}button{cursor:pointer;font-weight:650;padding:13px 18px;border-radius:14px}button:hover,button.active{background:#eeeaff;border-color:#6345dc}button.primary{background:#583acb;color:white;border-color:transparent}button.primary:hover{background:#4227af}button:disabled{opacity:.4;cursor:default}.hero{background:linear-gradient(120deg,#2a2063,#5935b2);color:white;position:relative;overflow:hidden}.hero button{color:#34217c}.hero p{max-width:72%}.hero svg{position:absolute;right:1%;width:26%;top:12%;pointer-events:none}h1,h2,h3{line-height:1.3;margin:0 0 14px}h1{font-size:clamp(25px,4vw,38px)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}.grid button{text-align:left;display:grid;gap:5px;padding:18px}.grid b{font-size:30px}.choice,input{width:100%;text-align:left;margin:6px 0}.choice strong{display:inline-block;width:32px;color:#684ac7}progress{width:100%;accent-color:#6440da;margin:18px 0 26px}.nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.nav button{padding:6px;min-width:38px;border-radius:10px;font-size:14px}.done,.ok{color:#08694e;background:#dcf8ef}.bad{color:#943916;background:#fff0df}.nav .active{outline:2px solid #684ac7}.tag{padding:5px 10px;border-radius:9px;font-size:14px;font-weight:bold}aside{background:#f4f1ff;padding:15px;border-radius:12px;margin-top:16px}p{overflow-wrap:anywhere}footer{text-align:center;margin:30px 0;font-size:14px}a{color:#55409c}
-.topics{grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:18px}.topicCard{display:flex;flex-direction:column;margin:0;padding:18px}.topicCard h3{display:flex;align-items:center;gap:12px;font-size:19px}.topicCard span{font-size:32px}.actions{display:grid;grid-template-columns:1fr 1.28fr;gap:8px}.actions button,.choices button,.topicCard .short,#previous,#next{font-size:15px;padding:12px 9px;text-align:center;align-items:center;line-height:1.35}.topicCard .short{margin:auto 0 14px;color:#5943ac;background:none;border:0;text-align:left;padding:8px 0}.short:hover{text-decoration:underline}.actions button:first-child{background:#f0edff;color:#462aab}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices .active{background:#5636bc;color:white}#detail{margin:20px 0;padding:22px;border-left:5px solid #8561df}#detail h2,section h1,section h3{margin-top:10px}@media(max-width:420px){body{padding:12px}.topicCard{padding:13px}.actions button{font-size:14px;padding:12px 5px}#detail{padding:15px}}.reading{margin-top:16px;border-top:1px solid #d8cff9}.reading summary{cursor:pointer;color:#4926a6;font-weight:700;padding:14px 0 4px}.reading:not([open]) span+span,.reading[open] span:first-child{display:none}.reading p{max-width:62ch;line-height:1.72;margin:14px 0 0}nav{display:flex;gap:6px;margin:0 0 12px}nav button{flex:1;padding:12px 2px;font-size:clamp(13px,3vw,16px)}nav button[aria-pressed=true]{background:#392282;color:white}.osn{display:flex;align-items:center;justify-content:space-between;background:#fff4d6;border-color:#efdb9e;gap:10px;flex-wrap:wrap;padding:16px 22px}.osn button{font-size:15px;padding:10px 16px}.hero h1{max-width:75%}.choices button,.choice,h2{overflow-wrap:anywhere}.choices button{text-align:left}.choice{line-height:1.45}#detail{overflow-wrap:anywhere}h2{font-size:clamp(19px,4vw,25px)}@media(max-width:500px){.hero svg{top:25%}.hero p{font-size:15px}.hero small{font-size:12px}.hero h1{font-size:24px}.osn{justify-content:center}}</style>
+.topics{grid-template-columns:repeat(auto-fit,minmax(min(355px,100%),1fr));gap:18px}.topicCard{display:flex;flex-direction:column;margin:0;padding:18px}.topicCard h3{display:flex;align-items:center;gap:12px;font-size:19px}.topicCard span{font-size:32px}.actions{display:grid;grid-template-columns:1fr 1.28fr;gap:8px}.actions button,.choices button,.topicCard .short,#previous,#next{font-size:15px;padding:12px 9px;text-align:center;align-items:center;line-height:1.35}.topicCard .short{margin:auto 0 14px;color:#5943ac;background:none;border:0;text-align:left;padding:8px 0}.short:hover{text-decoration:underline}.actions button:first-child{background:#f0edff;color:#462aab}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices .active{background:#5636bc;color:white}#detail{margin:20px 0;padding:22px;border-left:5px solid #8561df}#detail h2,section h1,section h3{margin-top:10px}@media(max-width:420px){body{padding:12px}.topicCard{padding:13px}.actions button{font-size:14px;padding:12px 5px}#detail{padding:15px}}.reading{margin-top:16px;border-top:1px solid #d8cff9}.reading summary{cursor:pointer;color:#4926a6;font-weight:700;padding:14px 0 4px}.reading:not([open]) span+span,.reading[open] span:first-child{display:none}.reading p{max-width:62ch;line-height:1.72;margin:14px 0 0}nav{display:flex;gap:6px;margin:0 0 12px}nav button{flex:1;padding:12px 2px;font-size:clamp(13px,3vw,16px)}nav button[aria-pressed=true]{background:#392282;color:white}.osn{display:flex;align-items:center;justify-content:space-between;background:#fff4d6;border-color:#efdb9e;gap:10px;flex-wrap:wrap;padding:16px 22px}.osn button{font-size:15px;padding:10px 16px}.hero h1{max-width:75%}.choices button,.choice,h2{overflow-wrap:anywhere}.choices button{text-align:left}.choice{line-height:1.45}#detail{overflow-wrap:anywhere}h2{font-size:clamp(19px,4vw,25px)}@media(max-width:500px){.hero svg{top:25%}.hero p{font-size:15px}.hero small{font-size:12px}.hero h1{font-size:24px}.osn{justify-content:center}}.sources{padding:22px;background:#fffae9;border-color:#efdaa0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filters button{font-size:15px;overflow-wrap:anywhere;padding:12px}.source{display:inline-block;font-weight:750;font-size:14px;color:#5137a0;background:#efeaff;padding:4px 9px;border-radius:8px;overflow-wrap:anywhere}.s1{color:#834600;background:#ffedc9}.s2{color:#006054;background:#d7f8f1}.prompt{white-space:pre-line}summary{cursor:pointer}details{margin-top:10px}.sources p{margin:6px 0 14px}</style>
 <header>✦ Olimpiade Ayra <small>KMSI 2026 · LEVEL 1–4</small></header><main id="app"></main>
 <script>
 const app=document.querySelector('main')
@@ -27,7 +27,7 @@ async function choose(l,s){
  loading('Memuat latihan '+subjects[s])
  try{
   const data=await rpc('ayra_bank',{lvl:l,sub:s})
-  level=l;subject=s;bank=data;lessons=[];all=data.flatMap(t=>t.items)
+  level=l;subject=s;bank=data;lessons=[];all=data.flatMap(t=>t.items);all.forEach(x=>x.src=0)
   home()
  }catch(e){networkFailure(()=>choose(l,s),!!bank)}
 }
@@ -39,16 +39,77 @@ async function learn(i){
  }
  renderLesson(i)
 }
-async function osn(i){
- loading('Memuat latihan OSN')
- try{extra=(await rpc('ayra_bank',{lvl:0,sub:i}))[0].items}
- catch(e){networkFailure(()=>osn(i),true);return}
- renderOsn(i)
+const competition=['#kmsi','#osn','#englisholympiadruangguru']
+const isOral=x=>x.part==='Spoken Response'
+const hasSound=x=>['Spelling Bee','Conversations'].includes(x.part)
+function badge(x){return '<span class="source s'+x.src+'">'+competition[x.src]+'</span>'+(x.part?' <small>'+x.part+'</small>':'')}
+const configs=['Matematika','IPA','Bahasa Inggris']
+function sourceMenu(){
+ const en=subject===2, available=!en||level<=3
+ return `<section class="sources"><h2>Latihan gabungan</h2><p>${available?'Pilih satu lomba atau campur dua sumber untuk '+configs[subject]+'.':'English Olympiad saat ini tersedia untuk kelompok kelas 1–3. Pilih Level 1, 2, atau 3 untuk membukanya.'}</p>
+ <div class="filters"><button onclick="start(shuffle(all).slice(0,7),'KMSI · '+subjects[subject])">#kmsi · 7 soal</button>
+ ${available?`<button onclick="openGroup(false)">${competition[en?2:1]} →</button><button class="primary" onclick="openGroup(true)">Campur 7 soal</button>`:''}</div>
+ ${available?`<small>Campuran berisi 4 soal KMSI Level ${level} dan 3 soal ${en?'English Olympiad · '+['dasar','menengah','tantangan'][level-1]:'OSN '+(level<=2?'pemanasan':'lanjutan')}. Tanpa timer.</small>`:''}</section>`
 }
+let groups=[],audioCache={},voice
+const englishStages=[
+ [2,3,5,7,8,16,19],
+ [1,4,6,9,10,11,13,17,18,20],
+ [12,14,15,21,22,23,24,25]
+]
+function englishSet(){return englishStages[level-1].map(n=>extra[n-1])}
+async function openGroup(mixed){
+ const en=subject===2
+ if(en&&level>3)return
+ loading('Memuat latihan')
+ try{
+  groups=await rpc('ayra_bank',{lvl:0,sub:subject})
+  groups.forEach(t=>t.items.forEach((x,j)=>Object.assign(x,{src:en?2:1,part:en?t.title:(j<7?'Pemanasan':'Lanjutan'),group:t.id,offset:j})))
+  extra=groups.flatMap(t=>t.items)
+  if(mixed){
+   const other=en?englishSet():extra.slice(level<=2?0:7,level<=2?7:14)
+   start(shuffle([...shuffle(all).slice(0,4),...shuffle(other).slice(0,3)]),'Campuran · '+configs[subject]+' · Level '+level)
+  }else if(!en)renderOsn(subject)
+  else{
+   app.innerHTML=`<button onclick="home()">← Kembali</button><br><br><section><span class="source s2">#englisholympiadruangguru</span><h1>English Olympiad</h1><p>Latihan orisinal · SD kelas 1–3 · Tanpa timer</p><p>Gunakan suara untuk dikte dan percakapan. Dua jawaban lisan bisa dibandingkan sendiri dengan contoh saat review. Tidak ada rekaman.</p><p><button class="primary" onclick="start(shuffle(englishSet()),'English Olympiad · Level '+level)">Pilihan Level ${level} · ${englishSet().length} soal tertulis</button></p><small>Level latihan disusun untuk belajar bertahap. Paket lengkap di bawah mencakup seluruh kelompok SD 1–3.</small><br><br><button onclick="start(extra,'English Olympiad · SD 1–3')">Latihan lengkap · 40 soal</button></section><div class="grid">${groups.map((t,i)=>`<button onclick="start(groups[${i}].items,groups[${i}].title)">${t.title}<small>${t.items.length} soal →</small></button>`).join('')}</div><footer><a href="https://drive.google.com/file/d/1fTV2neYqxz9d5uUuLAOPSTQ-GgXUfN_K/view?usp=sharing">Acuan format final EAC 2026 · hlm. 22 dan 31–34</a></footer>`
+   scrollTo(0,0)
+  }
+ }catch(e){networkFailure(()=>openGroup(mixed),true)}
+}
+function silence(){voice=null;window.speechSynthesis?.cancel()}
+async function playSound(){
+ const x=list[pos],box=document.getElementById('sound')
+ const status=document.getElementById('soundStatus')
+ try{
+  silence()
+  const t=audioCache[x.group]??=await rpc('ayra_lesson',{topic:x.group})
+  if(!box.isConnected)return
+  const text=t.audio[x.offset]
+  box.textContent=text
+  if(!window.speechSynthesis)throw Error()
+  const u=voice=new SpeechSynthesisUtterance(text)
+  u.lang='en-US';u.rate=.82
+  u.onerror=()=>{if(voice===u)status.textContent='Suara tidak tersedia. Gunakan teks pendamping.'}
+  u.onend=()=>{if(voice===u)status.textContent='Boleh diputar ulang.'}
+  status.textContent='Mendengarkan…'
+  window.speechSynthesis.speak(u)
+ }catch(e){status.textContent=box.textContent?'Gunakan teks pendamping.':'Coba putar lagi saat terhubung ke internet.'}
+}
+function soundUI(x){return hasSound(x)?'<button onclick="playSound()">🔊 Putar suara</button> <small id="soundStatus"></small><details><summary>Teks untuk dibacakan pendamping</summary><p id="sound"></p><small>Tekan Putar suara untuk memuat teks.</small></details><br>':''}
+function oralUI(){return '<p>Ucapkan jawabanmu dalam bahasa Inggris, lalu tandai jika sudah selesai.</p><button class="choice '+(answers[pos]?'active':'')+'" onclick="answers[pos]=answers[pos]?\'\':\'Sudah dijawab lisan\';show()">'+(answers[pos]?'✓ Sudah dijawab lisan':'Tandai selesai')+'</button>'}
+async function reviewBatches(){
+ let rows=[]
+ for(let i=0;i<list.length;i+=35){
+  const entries=list.slice(i,i+35).map(({id},j)=>({id,value:answers[i+j]}))
+  rows=rows.concat(await rpc('ayra_review',{entries}))
+ }
+ return rows
+}
+
 async function grade(timeout){
  loading('Memeriksa jawaban')
  try{
-  const rows=await rpc('ayra_review',{entries:list.map(({id},i)=>({id,value:answers[i]}))})
+  const rows=await reviewBatches()
   if(rows.length!==list.length||rows.some((x,i)=>x.id!==list[i].id))throw Error()
   list=list.map((x,i)=>({...x,...rows[i]}))
  }catch(e){
@@ -63,7 +124,7 @@ function simulationLabel(i){
  return 'Simulasi Khusus Topik ini ('+bank[i].items.length+' soal)'
 }
 function topicCard(t,i){
- return `<article class="topicCard"><h3><span>${t.title.split(' ')[0]}</span>${t.title.slice(t.title.indexOf(' ')+1)}</h3><button class="short" onclick="topic(${i})">Latihan 7 soal · Paket A atau B →</button><div class="actions"><button onclick="learn(${i})">Pembahasan Materi</button><button class="primary" onclick="practice(${i},2)">${simulationLabel(i)}</button></div></article>`
+ return `<article class="topicCard"><small>#kmsi</small><h3><span>${t.title.split(' ')[0]}</span>${t.title.slice(t.title.indexOf(' ')+1)}</h3><button class="short" onclick="topic(${i})">Latihan 7 soal · Paket A atau B →</button><div class="actions"><button onclick="learn(${i})">Pembahasan Materi</button><button class="primary" onclick="practice(${i},2)">${simulationLabel(i)}</button></div></article>`
 }
 function renderLesson(i){
  const {head,cards}=lessons[i]
@@ -92,10 +153,10 @@ function guess(i,n,el){
  const h=lessons[i].head
  document.getElementById('feedback').innerHTML=`<aside class="${n===3?'ok':'bad'}"><b>${n===3?'Tepat!':'Coba lagi, ya.'}</b> ${h[5]}</aside>`
 }
-function home(){
+function home(){silence()
 clearInterval(timer)
 app.innerHTML=`<nav aria-label="Pilih level">${[1,2,3,4].map(n=>`<button aria-pressed="${level===n}" onclick="choose(${n},subject)">Level ${n}</button>`).join("")}</nav><nav aria-label="Pilih pelajaran">${subjects.map((name,i)=>`<button aria-pressed="${subject===i}" onclick="choose(level,${i})">${name}</button>`).join("")}</nav><section class=hero><svg viewBox="0 0 200 190" aria-hidden=true><g transform="rotate(-25 100 95)"><circle cx="100" cy="95" r="62" fill="#ffbc80"/><path d="M43 71Q110 98 160 78M49 128Q100 144 151 128" stroke="#f99574" stroke-width="12" fill="none"/><path d="M40 78C-70 130 270 130 160 78" fill="none" stroke="#f9e899" stroke-width="11"/></g><path fill="white" d="M36 13l4 13 13 4-13 4-4 13-4-13-13-4 13-4zM162 132l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/></svg><small style="color:#f7daba">SIMULASI KMSI · LEVEL ${level}</small><h1>${subjects[subject]}</h1><p>${bank.length} topik · ${all.length} soal<br>30 pilihan ganda · 5 isian · 60 menit</p><button onclick="simulate()">Mulai simulasi →</button></section>
-<section class=osn><strong>🏅 Persiapan OSN SD</strong><div><button onclick="osn(0)">Matematika</button> <button onclick="osn(1)">IPA</button></div></section><h2>Belajar per topik</h2><p>${all.length} soal · Latihan topik tanpa batas waktu. Untuk isian angka, cukup ketik angkanya. Tekan <b>Hasil</b> di soal terakhir untuk melihat pembahasan jawaban.</p><div class="grid topics">${bank.map(topicCard).join("")}</div><footer>Simulasi mengikuti format contoh KMSI 2025. Soal latihan disusun sendiri.<br><a href="https://science.nasa.gov/solar-system/planets/">Tata surya · NASA</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/SILABUS%20OSN%20SD.pdf">Silabus OSN SD 2022</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/2023.08.20%20Lembar%20Kerja%20Eksplorasi.pdf">Eksplorasi OSN 2023</a><br>Soal dan penilaian online melalui Supabase. Jawaban tidak disimpan sebagai riwayat.<br>Latihan mandiri berdasarkan kisi-kisi 2026. Bukan soal resmi.</footer>`
+${sourceMenu()}<h2>Belajar per topik</h2><p>${all.length} soal · Latihan topik tanpa batas waktu. Untuk isian angka, cukup ketik angkanya. Tekan <b>Hasil</b> di soal terakhir untuk melihat pembahasan jawaban.</p><div class="grid topics">${bank.map(topicCard).join("")}</div><footer>Simulasi KMSI mengikuti format contoh 2025. Tag menunjukkan acuan latihan, bukan penerbit soal. Soal latihan disusun sendiri.<br><a href="https://science.nasa.gov/solar-system/planets/">Tata surya · NASA</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/SILABUS%20OSN%20SD.pdf">Silabus OSN SD 2022</a> · <a href="https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/2023.08.20%20Lembar%20Kerja%20Eksplorasi.pdf">Eksplorasi OSN 2023</a><br>Soal dan penilaian online melalui Supabase. Jawaban tidak disimpan sebagai riwayat.<br>Latihan mandiri. Bukan soal resmi.</footer>`
 scrollTo(0,0)}
 function pack(items){
  if(level!==2||subject!==1)return [[0,2,4,6,8,10,12],[1,3,5,7,9,11,13]].map(ids=>ids.map(i=>items[i]))
@@ -115,7 +176,7 @@ function practice(i,j){
 }
 function start(items,name,timed=false){
  clearInterval(timer);title=name;exam=timed;pos=0;answers=items.map(()=>'')
- list=items.map(x=>({id:x.id,q:x.q,hot:x.hot,options:x.options&&shuffle(x.options)}))
+ list=items.map(x=>({id:x.id,q:x.q,hot:x.hot,src:x.src,part:x.part,group:x.group,offset:x.offset,options:x.options&&shuffle(x.options)}))
  if(exam){end=Date.now()+3600000;timer=setInterval(tick,500)}
  show()
 }
@@ -128,12 +189,12 @@ function navigation(){
  document.getElementById('numbers').innerHTML=answers.map((a,i)=>`<button class="${a.trim()?'done':''} ${i===pos?'active':''}" onclick="pos=${i};show()">${i+1}</button>`).join('')
  document.getElementById('count').textContent=answers.filter(a=>a.trim()).length+' dari '+list.length+' terjawab'
 }
-function show(){
+function show(){silence()
  let x=list[pos]
- app.innerHTML=`<div class=row><b>${title}</b><button onclick="if(confirm('Keluar dan hapus jawaban sesi ini?'))home()">Keluar</button></div><br><section><div class=row><small>${x.hot?"Aplikasi":"INGATAN & PEMAHAMAN"} · SOAL ${pos+1} / ${list.length} · ${x.options?'PILIHAN GANDA':'ISIAN SINGKAT'}</small><b id=clock></b></div><progress value="${pos+1}" max="${list.length}"></progress><h2>${x.q}</h2>
- ${x.options?x.options.map((v,i)=>`<button class="choice ${answers[pos]===v?'active':''}" aria-pressed="${answers[pos]===v}" onclick="answers[pos]=list[pos].options[${i}];show()"><strong>${'ABCD'[i]}</strong>${v}</button>`).join(''):'<input maxlength="96" aria-label="Jawaban" placeholder="Ketik jawabanmu" oninput="answers[pos]=this.value;navigation()">'}
+ app.innerHTML=`<div class=row><b>${title}</b><button onclick="if(confirm('Keluar dan hapus jawaban sesi ini?'))home()">Keluar</button></div><br><section><div class=row><small>${x.hot?"Aplikasi":"INGATAN & PEMAHAMAN"} · SOAL ${pos+1} / ${list.length} · ${isOral(x)?'LISAN':x.options?'PILIHAN GANDA':'ISIAN SINGKAT'}</small><b id=clock></b></div><progress value="${pos+1}" max="${list.length}"></progress>${badge(x)}<h2 class="prompt">${x.q}</h2>${soundUI(x)}
+ ${isOral(x)?oralUI():x.options?x.options.map((v,i)=>`<button class="choice ${answers[pos]===v?'active':''}" aria-pressed="${answers[pos]===v}" onclick="answers[pos]=list[pos].options[${i}];show()"><strong>${'ABCD'[i]}</strong>${v}</button>`).join(''):'<input maxlength="96" aria-label="Jawaban" placeholder="Ketik jawabanmu" oninput="answers[pos]=this.value;navigation()">'}
  <br><br><div class=row><button ${pos?'':'disabled'} onclick="pos--;show()">← Kembali</button>${pos===list.length-1?'<button class=primary onclick="finish()">Hasil</button>':'<button class=primary onclick="pos++;show()">Lanjut →</button>'}</div></section><small id=count></small><div class=nav id=numbers></div><small>Pilih nomor untuk memeriksa jawaban. Hijau berarti sudah diisi.</small>${exam?'<aside>Waktu habis, jawaban otomatis dinilai. Pilihan ganda benar +3, salah atau kosong −1. Isian benar +5, salah atau kosong −2.</aside>':''}`
- if(!x.options)document.querySelector('input').value=answers[pos]
+ if(!x.options&&!isOral(x))document.querySelector('input').value=answers[pos]
  navigation();scrollTo(0,0);if(exam)tick()
 }
 const correct=x=>x.ok
@@ -142,16 +203,16 @@ function finish(timeout=false){
  let empty=answers.filter(a=>!a.trim()).length
  if(!timeout&&empty&&!confirm('Masih ada '+empty+' soal kosong. Tetap lihat hasil?'))return
  clearInterval(timer)
- grade(timeout)
+ silence();grade(timeout)
 }
-function renderReview(timeout){ const empty=answers.filter(a=>!a.trim()).length;
- retry=list.filter((x,i)=>!correct(x,answers[i]))
+function renderReview(timeout){ const graded=list.filter(x=>!isOral(x)),oral=list.length-graded.length,empty=answers.filter((a,i)=>!isOral(list[i])&&!a.trim()).length;
+ retry=graded.filter((x,i)=>!correct(x,answers[i]))
  let points=list.reduce((n,x,i)=>n+(correct(x,answers[i])?(x.options?3:5):(x.options?-1:-2)),0)
- app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${list.length-retry.length} dari ${list.length} benar</h1><p>${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article><span class="tag ${ok?'ok':'bad'}">${ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>Kunci — <b>${x.k.split('/')[0]}</b><aside><b>Pembahasan</b><br>${x.why}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
+ app.innerHTML=`<section class=hero>${timeout?'Waktu habis.':''}<h1>${graded.length?(graded.length-retry.length)+" dari "+graded.length+" benar":"Review lisan"}</h1><p>${oral?oral+" lisan · cek sendiri. ":""}${retry.length-empty} salah · ${empty} kosong ${exam?'· Skor '+points+' / 115':''}</p><div class=row>${retry.length?'<button onclick="start(retry,\'Latihan ulang\')">Ulangi '+retry.length+' soal</button>':'Hebat, Ayra!'}<button onclick="home()">Pilih topik</button></div></section><h2>Review jawaban</h2>${list.map((x,i)=>{let ok=correct(x,answers[i]);return `<article>${badge(x)} <span class="tag ${isOral(x)||ok?'ok':'bad'}">${isOral(x)?'Cek sendiri':ok?'✓ Benar':answers[i].trim()?'Belum tepat':'Kosong'}</span><p class="prompt"><b>${i+1}. ${x.q}</b></p>Jawabanmu — <span class=answer></span><br>${isOral(x)?'Contoh':'Kunci'} — <b>${x.k.split('/')[0]}</b><aside><b>Pembahasan</b><br>${x.why}</aside></article>`}).join('')}<button onclick="home()">Kembali ke topik</button>`
  document.querySelectorAll('.answer').forEach((el,i)=>el.textContent=answers[i].trim()||'—');scrollTo(0,0)
 }
 function renderOsn(i){
- app.innerHTML=`<section><small>PERSIAPAN OSN SD · ${i?'IPA':'MATEMATIKA'}</small><h1>Tantangan penalaran</h1><p>Soal orisinal untuk berlatih bertahap, terpisah dari level KMSI. Tanpa batas waktu. Pembahasan ada di akhir.</p><div class=grid><button onclick="start(extra.slice(0,7),'OSN · Pemanasan')">Pemanasan · 7 soal</button><button onclick="start(extra.slice(7),'OSN · Lanjutan')">Lanjutan · 7 soal</button><button onclick="start(extra,'OSN · Lengkap')">Semua · 14 soal</button></div></section><button onclick="home()">← Kembali</button>`
+ app.innerHTML=`<section><small> #osn · PERSIAPAN OSN SD · ${i?'IPA':'MATEMATIKA'}</small><h1>Tantangan penalaran</h1><p>Soal orisinal untuk berlatih bertahap, untuk Level 1–2 (pemanasan) dan Level 3–4 (lanjutan). Pembagian ini khusus latihan, bukan syarat lomba. Tanpa batas waktu. Pembahasan ada di akhir.</p><div class=grid><button onclick="start(extra.slice(0,7),'OSN · Pemanasan')">Pemanasan · 7 soal</button><button onclick="start(extra.slice(7),'OSN · Lanjutan')">Lanjutan · 7 soal</button><button onclick="start(extra,'OSN · Lengkap')">Semua · 14 soal</button></div></section><button onclick="home()">← Kembali</button>`
  scrollTo(0,0)
 }
 function simulate(){
